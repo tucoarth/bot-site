@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bot do Tuco</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    overflow: hidden;
+}
+
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: #0f172a;
+    z-index: -1;
+}
+
+.container {
+    position: relative;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(88,101,242,0.3);
+    max-width: 500px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #5865F2;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    box-shadow: 0 0 20px #5865F2;
+    transform: scale(1.05);
+}
+
+.social {
+    margin-top: 25px;
+}
+
+.social a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
+}
+
+.instagram {
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+
+.tiktok {
+    background: black;
+    box-shadow: 0 0 10px #00f2ea;
+}
+
+.social a:hover {
+    transform: scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<div class="container">
+    <h1>🤖 Bot do Tuco</h1>
+    <p>O melhor bot para seu servidor Discord.</p>
+
+    <a href="https://discord.com/oauth2/authorize?client_id=1474321704208830505&scope=bot&permissions=8" target="_blank">
+        <button class="btn">🚀 Adicionar ao Discord</button>
+    </a>
+
+    <div class="social">
+        <a href="https://instagram.com/SEU_INSTAGRAM" target="_blank" class="instagram">📸 Arthr</a>
+        <a href="https://tiktok.com/@SEU_TIKTOK" target="_blank" class="tiktok">🎵 tucoozk</a>
+    </div>
+</div>
+
+<!-- Biblioteca de partículas -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80 },
+    color: { value: "#5865F2" },
+    shape: { type: "circle" },
+    opacity: { value: 0.5 },
+    size: { value: 3 },
+    line_linked: {
+      enable: true,
+      distance: 150,
+      color: "#5865F2",
+      opacity: 0.4,
+      width: 1
+    },
+    move: { enable: true, speed: 2 }
+  },
+  interactivity: {
+    detect_on: "canvas",
+    events: {
+      onhover: { enable: true, mode: "repulse" }
+    }
+  }
+});
+</script>
+
+</body>
+</html>
